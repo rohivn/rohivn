@@ -1,28 +1,15 @@
-<div align="center">
+<h1 align="center">Rohit Nath</h1>
 
-# Rohit Nath
+<p align="center">
+  <b>AI Systems · LLMs · Software</b>
+</p>
 
-**AI / ML · Python · LLMs**
-
-Exploring how AI systems work and how to build them.
-
-</div>
-
----
-
-### Interests
-
-- Machine Learning
-- LLMs
-- Data
-- AI systems
-
-### Exploring
-
-- AI agents
-- APIs
-- System design
+<p align="center">
+  just tryna make cool stuff. That's pretty much it.
+</p>
 
 ---
 
-<sub>Currently learning and building.</sub>
+<p align="center">
+  Into building things and figuring out how they work.
+</p>
